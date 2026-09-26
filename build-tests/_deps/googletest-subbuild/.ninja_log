@@ -1,0 +1,21 @@
+# ninja log v7
+1	48	8121230178771803	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-mkdir	d9365d5a3601a942
+1	48	8121230178771803	C:/Users/henri/Documents/Github/Gran-Ornament/build-tests/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-mkdir	d9365d5a3601a942
+49	998	8121230188278352	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-download	ac2cdae7b28a21f8
+49	998	8121230188278352	C:/Users/henri/Documents/Github/Gran-Ornament/build-tests/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-download	ac2cdae7b28a21f8
+998	1042	8121230188709075	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-update	12e57861d99ff4a4
+998	1042	8121230188709075	C:/Users/henri/Documents/Github/Gran-Ornament/build-tests/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-update	12e57861d99ff4a4
+1042	1084	8121230189136350	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-patch	f75acf7a2b3e2e0d
+1042	1084	8121230189136350	C:/Users/henri/Documents/Github/Gran-Ornament/build-tests/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-patch	f75acf7a2b3e2e0d
+1084	1127	8121230189561479	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-configure	3e32066e0fa88c3
+1084	1127	8121230189561479	C:/Users/henri/Documents/Github/Gran-Ornament/build-tests/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-configure	3e32066e0fa88c3
+1127	1168	8121230189982165	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-build	dcc95b608e3c31c7
+1127	1168	8121230189982165	C:/Users/henri/Documents/Github/Gran-Ornament/build-tests/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-build	dcc95b608e3c31c7
+1169	1208	8121230190382903	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-install	f5208b1909366b0d
+1169	1208	8121230190382903	C:/Users/henri/Documents/Github/Gran-Ornament/build-tests/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-install	f5208b1909366b0d
+1208	1249	8121230190784057	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-test	6175c80c9eade5f7
+1208	1249	8121230190784057	C:/Users/henri/Documents/Github/Gran-Ornament/build-tests/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-test	6175c80c9eade5f7
+1249	1305	8121230191342722	CMakeFiles/googletest-populate-complete	c777d41c0794812d
+1249	1305	8121230191342722	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-done	c777d41c0794812d
+1249	1305	8121230191342722	C:/Users/henri/Documents/Github/Gran-Ornament/build-tests/_deps/googletest-subbuild/CMakeFiles/googletest-populate-complete	c777d41c0794812d
+1249	1305	8121230191342722	C:/Users/henri/Documents/Github/Gran-Ornament/build-tests/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-done	c777d41c0794812d

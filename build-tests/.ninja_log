@@ -1,0 +1,15 @@
+# ninja log v7
+68	408	8121230213443706	CMakeFiles/test_blink.dir/test_blink.cpp.obj	35e5a164d427a82c
+409	596	8121230216853919	test_blink.exe	1b6050ca6989fc6b
+63	1318	8121230213393442	_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj	a80a7598b69543e8
+72	1355	8121230213483682	CMakeFiles/auto_off_test.dir/auto_off_test.cpp.obj	8b8254c6e78c3290
+77	1598	8121230213533480	_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj	9da71cea3a09b19
+58	2122	8121230213343442	_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.obj	68cdb08f31d5a19a
+12	5006	8121230212880151	_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj	b2ff05c93ea39ef3
+5008	5250	8121230262835688	lib/libgtest.a	5e7c328868506031
+5250	5438	8121230265260235	lib/libgmock.a	a2246486b9fbfed0
+5257	5446	8121230265335333	lib/libgtest_main.a	2ef498cf96a6f023
+5438	5598	8121230267138854	lib/libgmock_main.a	aeabc9f2cc392683
+5446	6005	8121230272749233	auto_off_test.exe	f4e744dcac0c5cf6
+5446	6005	8121230272749233	auto_off_test_e3b0c442_tests.cmake	f4e744dcac0c5cf6
+5446	6005	8121230272749233	C:/Users/henri/Documents/Github/Gran-Ornament/build-tests/auto_off_test_e3b0c442_tests.cmake	f4e744dcac0c5cf6

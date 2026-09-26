@@ -1,0 +1,127 @@
+Start testing: Sep 26 12:50 Romance Daylight Time
+----------------------------------------------------------
+1/5 Testing: AutoOff.NotExpiredBeforeStart
+1/5 Test: AutoOff.NotExpiredBeforeStart
+Command: "C:/Users/henri/Documents/Github/Gran-Ornament/build-tests/auto_off_test.exe" "--gtest_filter=AutoOff.NotExpiredBeforeStart" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/henri/Documents/Github/Gran-Ornament/build-tests
+"AutoOff.NotExpiredBeforeStart" start time: Sep 26 12:50 Romance Daylight Time
+Output:
+----------------------------------------------------------
+Running main() from C:/Users/henri/Documents/Github/Gran-Ornament/build-tests/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AutoOff.NotExpiredBeforeStart
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AutoOff
+[ RUN      ] AutoOff.NotExpiredBeforeStart
+[       OK ] AutoOff.NotExpiredBeforeStart (0 ms)
+[----------] 1 test from AutoOff (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"AutoOff.NotExpiredBeforeStart" end time: Sep 26 12:50 Romance Daylight Time
+"AutoOff.NotExpiredBeforeStart" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/5 Testing: AutoOff.ExpiresExactlyAtFourHours
+2/5 Test: AutoOff.ExpiresExactlyAtFourHours
+Command: "C:/Users/henri/Documents/Github/Gran-Ornament/build-tests/auto_off_test.exe" "--gtest_filter=AutoOff.ExpiresExactlyAtFourHours" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/henri/Documents/Github/Gran-Ornament/build-tests
+"AutoOff.ExpiresExactlyAtFourHours" start time: Sep 26 12:50 Romance Daylight Time
+Output:
+----------------------------------------------------------
+Running main() from C:/Users/henri/Documents/Github/Gran-Ornament/build-tests/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AutoOff.ExpiresExactlyAtFourHours
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AutoOff
+[ RUN      ] AutoOff.ExpiresExactlyAtFourHours
+[       OK ] AutoOff.ExpiresExactlyAtFourHours (0 ms)
+[----------] 1 test from AutoOff (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"AutoOff.ExpiresExactlyAtFourHours" end time: Sep 26 12:50 Romance Daylight Time
+"AutoOff.ExpiresExactlyAtFourHours" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/5 Testing: AutoOff.SurvivesTickWraparound
+3/5 Test: AutoOff.SurvivesTickWraparound
+Command: "C:/Users/henri/Documents/Github/Gran-Ornament/build-tests/auto_off_test.exe" "--gtest_filter=AutoOff.SurvivesTickWraparound" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/henri/Documents/Github/Gran-Ornament/build-tests
+"AutoOff.SurvivesTickWraparound" start time: Sep 26 12:50 Romance Daylight Time
+Output:
+----------------------------------------------------------
+Running main() from C:/Users/henri/Documents/Github/Gran-Ornament/build-tests/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AutoOff.SurvivesTickWraparound
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AutoOff
+[ RUN      ] AutoOff.SurvivesTickWraparound
+[       OK ] AutoOff.SurvivesTickWraparound (0 ms)
+[----------] 1 test from AutoOff (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"AutoOff.SurvivesTickWraparound" end time: Sep 26 12:50 Romance Daylight Time
+"AutoOff.SurvivesTickWraparound" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/5 Testing: AutoOff.StopCancels
+4/5 Test: AutoOff.StopCancels
+Command: "C:/Users/henri/Documents/Github/Gran-Ornament/build-tests/auto_off_test.exe" "--gtest_filter=AutoOff.StopCancels" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/henri/Documents/Github/Gran-Ornament/build-tests
+"AutoOff.StopCancels" start time: Sep 26 12:50 Romance Daylight Time
+Output:
+----------------------------------------------------------
+Running main() from C:/Users/henri/Documents/Github/Gran-Ornament/build-tests/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AutoOff.StopCancels
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AutoOff
+[ RUN      ] AutoOff.StopCancels
+[       OK ] AutoOff.StopCancels (0 ms)
+[----------] 1 test from AutoOff (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"AutoOff.StopCancels" end time: Sep 26 12:50 Romance Daylight Time
+"AutoOff.StopCancels" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/5 Testing: blink
+5/5 Test: blink
+Command: "C:/Users/henri/Documents/Github/Gran-Ornament/build-tests/test_blink.exe"
+Directory: C:/Users/henri/Documents/Github/Gran-Ornament/build-tests
+"blink" start time: Sep 26 12:50 Romance Daylight Time
+Output:
+----------------------------------------------------------
+All tests passed
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"blink" end time: Sep 26 12:50 Romance Daylight Time
+"blink" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Sep 26 12:50 Romance Daylight Time

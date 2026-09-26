@@ -1,0 +1,32 @@
+{
+  "tests": 4,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "AutoOff",
+      "tests": 4,
+      "testsuite": [
+        {
+          "name": "NotExpiredBeforeStart",
+          "file": "C:\/Users\/henri\/Documents\/Github\/Gran-Ornament\/firmware\/tests\/auto_off_test.cpp",
+          "line": 6
+        },
+        {
+          "name": "ExpiresExactlyAtFourHours",
+          "file": "C:\/Users\/henri\/Documents\/Github\/Gran-Ornament\/firmware\/tests\/auto_off_test.cpp",
+          "line": 12
+        },
+        {
+          "name": "SurvivesTickWraparound",
+          "file": "C:\/Users\/henri\/Documents\/Github\/Gran-Ornament\/firmware\/tests\/auto_off_test.cpp",
+          "line": 19
+        },
+        {
+          "name": "StopCancels",
+          "file": "C:\/Users\/henri\/Documents\/Github\/Gran-Ornament\/firmware\/tests\/auto_off_test.cpp",
+          "line": 27
+        }
+      ]
+    }
+  ]
+}

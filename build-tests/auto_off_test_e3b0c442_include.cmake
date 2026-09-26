@@ -1,0 +1,5 @@
+if(EXISTS "C:/Users/henri/Documents/Github/Gran-Ornament/build-tests/auto_off_test_e3b0c442_tests.cmake")
+  include("C:/Users/henri/Documents/Github/Gran-Ornament/build-tests/auto_off_test_e3b0c442_tests.cmake")
+else()
+  add_test(auto_off_test_NOT_BUILT auto_off_test_NOT_BUILT)
+endif()

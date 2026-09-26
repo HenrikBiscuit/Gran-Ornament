@@ -1,0 +1,6 @@
+AutoOff.NotExpiredBeforeStart 1 0.0494291
+AutoOff.ExpiresExactlyAtFourHours 1 0.0511951
+AutoOff.SurvivesTickWraparound 1 0.0508388
+AutoOff.StopCancels 1 0.0514443
+blink 1 0.0604736
+---
