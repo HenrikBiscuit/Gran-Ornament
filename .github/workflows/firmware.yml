@@ -33,3 +33,42 @@ jobs:
           cmake -S firmware/tests -B build-tests
           cmake --build build-tests --config Release
           ctest --test-dir build-tests -C Release --output-on-failure
+
+  lint:
+    name: Lint (clang-tidy)
+    # Independent of the cross-compile build; runs in parallel. ubuntu-latest
+    # ships clang-tidy/clang-format by default.
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Show toolchain
+        run: |
+          clang-tidy --version
+          clang-format --version
+
+      # Lint the project's own C++ (App + the gtest-free logic headers that the
+      # PC tests exercise). CubeMX/ST-generated Core/ and Drivers/ are parsed
+      # via --extra-arg includes but not flagged (only the listed main files
+      # are analyzed). Warnings-as-errors are set in `.clang-tidy`.
+      - name: Run clang-tidy
+        working-directory: firmware/devboard/Gran_Ornament
+        run: |
+          clang-tidy \
+            App/Src/app.cpp \
+            App/Inc/output_pin.hpp \
+            App/Inc/blink.hpp \
+            App/Inc/auto_off.hpp \
+            -extra-arg=-std=c++17 \
+            -extra-arg=-IApp/Inc \
+            -extra-arg=-ICore/Inc \
+            -extra-arg=-IDrivers/STM32G0xx_HAL_Driver/Inc \
+            -extra-arg=-IDrivers/STM32G0xx_HAL_Driver/Inc/Legacy \
+            -extra-arg=-IDrivers/CMSIS/Device/ST/STM32G0xx/Include \
+            -extra-arg=-IDrivers/CMSIS/Include \
+            -extra-arg=-DUSE_HAL_DRIVER \
+            -extra-arg=-DSTM32G030xx \
+            --quiet
