@@ -643,7 +643,7 @@
       "netlist": "",
       "plot": "../../fabrication/Rev1/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "../../../mechanical/src/PCBWithSomeComp.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""

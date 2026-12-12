@@ -38,7 +38,7 @@ constexpr std::uint32_t brightness_scale(std::uint32_t vbat_mv)
     if (vbat_mv <= kVbatRefMv) {
         return kPermilleMax;
     }
-    return (kVbatRefMv - kLedDropMv) * kPermilleMax / (vbat_mv - kLedDropMv);
+    return (kVbatRefMv - kLedDropMv) * kPermilleMax / (vbat_mv - kLedDrop Mv);
 }
 
 // Applies a scale from brightness_scale() to a level in permille.
