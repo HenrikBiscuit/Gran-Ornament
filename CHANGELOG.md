@@ -11,6 +11,9 @@ Hardware and firmware are versioned separately.
 - Rev 1 PCB layout. Power path: USB-C, MCP73831 charger (100 mA), DW01A + FS8205A protection, TPS7A0233 LDO. 470 Ω per LED, 1M/1M VBAT divider on PA1.
 - Rev 1 fabrication files for JLCPCB (Gerbers, BOM, CPL) in `hardware/fabrication/Rev1/`. First batch ordered.
 - Rev 1 boards made and assembled by JLCPCB, and working as intended.
+### Mechanical
+- 3D-printed tree in `mechanical/`: tree top, base, border ring for the photo panels, CAD sources and instructions.
+- Border ring: the hole is 0.2 mm smaller per side than before, so the photo panel overlaps it. Checked in CAD, not printed yet.
 ### Firmware
 - Dev board bring-up started.
 - PWM on all 7 LED channels (TIM1, TIM3, TIM14, TIM16), open drain, 12 bit at ~3.9 kHz.

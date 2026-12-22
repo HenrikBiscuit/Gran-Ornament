@@ -22,7 +22,7 @@ Designed and built in Denmark. This repository is the open build log: hardware, 
 - **Electronics:** a two-sided KiCad board with USB-C charging, LiPo protection and a regulator that draws about 25 nA, assembled by JLCPCB.
 - **Firmware:** C++17 on an STM32G030. Seven 12-bit PWM channels, a candle flicker made from Perlin-style noise, battery measurement, and Standby between uses.
 - **Testing:** the logic is kept separate from the hardware, so it runs in GoogleTest on a PC. CI builds, lints and tests every push.
-- **Enclosure:** a 3D-printed tree with a lithophane on each side.
+- **Enclosure:** a [3D-printed tree](mechanical/) with a lithophane on each side.
 - **Decisions:** the reasoning, measurements and mistakes are written down in the [design decisions](docs/design-decisions.md) and the [bring-up log](docs/bring-up/README.md).
 
 ## The board
@@ -54,6 +54,7 @@ The firmware evens out the brightness as the battery drains, down to the 3.6 V c
 | [`hardware/`](hardware/) | KiCad project, datasheet links, fabrication outputs (Gerbers, BOM, CPL). Each ordered revision is a [Release](../../releases), e.g. [`hw-v1`](../../releases/tag/hw-v1) |
 | [`firmware/`](firmware/) | STM32G030 firmware. How to build, test and lint: [`firmware/README.md`](firmware/README.md) |
 | [`firmware/tests/`](firmware/tests/) | Host-side GoogleTest tests for the firmware logic, run in CI and by the pre-push gate |
+| [`mechanical/`](mechanical/) | The 3D-printed tree: print files, CAD sources and how to make the photo panels |
 | [`docs/`](docs/) | Design decisions, power budget, pinout, bring-up notes, images |
 | [`CHANGELOG.md`](CHANGELOG.md) | What changed, per hardware and firmware version |
 
