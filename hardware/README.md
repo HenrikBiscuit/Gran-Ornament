@@ -13,7 +13,7 @@
 
 | Rev | Date | Status | Notes |
 |---|---|---|---|
-| Rev 1 | 2026-10 | First batch ordered ([`fabrication/Rev1/`](fabrication/Rev1/)) | First design. JLCPCB assembly |
+| Rev 1 | 2026-10 | Built and working ([`fabrication/Rev1/`](fabrication/Rev1/)) | First design. Made and assembled by JLCPCB |
 
 Each revision that is sent to fabrication gets a Git tag (`hw-v1`, `hw-v2`, ...) and a
 GitHub Release with the fabrication zip attached, so it is always possible to see exactly

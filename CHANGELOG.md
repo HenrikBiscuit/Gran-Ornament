@@ -10,6 +10,7 @@ Hardware and firmware are versioned separately.
 - LED pins reassigned: star on PB0 (TIM1_CH2N), back bottom row on PA4 (TIM14_CH1), front top row on PB8 (TIM16_CH1) (DD-005).
 - Rev 1 PCB layout. Power path: USB-C, MCP73831 charger (100 mA), DW01A + FS8205A protection, TPS7A0233 LDO. 470 Ω per LED, 1M/1M VBAT divider on PA1.
 - Rev 1 fabrication files for JLCPCB (Gerbers, BOM, CPL) in `hardware/fabrication/Rev1/`. First batch ordered.
+- Rev 1 boards made and assembled by JLCPCB, and working as intended.
 ### Firmware
 - Dev board bring-up started.
 - PWM on all 7 LED channels (TIM1, TIM3, TIM14, TIM16), open drain, 12 bit at ~3.9 kHz.
@@ -42,4 +43,5 @@ Hardware and firmware are versioned separately.
 - Power budget: storage drain calculated for a 250 mAh cell.
 - Pinout: PA1 is VBAT_SENSE.
 - Bring-up log: battery measurement and cutoff.
+- README shows the finished Rev 1 ornament, with photos of the ornament and the board, and a demo clip.
 - All Markdown files brought up to date: README status, parts and roadmap, hardware revisions, datasheet list, firmware module overview, dev-board checklist. DD-002 and DD-008 decided. The bring-up log renders as Markdown again.
