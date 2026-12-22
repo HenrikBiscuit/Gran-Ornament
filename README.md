@@ -106,7 +106,7 @@ Gran Ornament is **source-available for non-commercial use**. You're welcome to 
 
 | What | Licence |
 |---|---|
-| Hardware (`hardware/`), documentation and images (`docs/`) | [CC BY-NC-SA 4.0](LICENSE-CC-BY-NC-SA) |
+| Hardware (`hardware/`), 3D files (`mechanical/`), documentation and images (`docs/`) | [CC BY-NC-SA 4.0](LICENSE-CC-BY-NC-SA) |
 | Firmware (`firmware/`) | [PolyForm Noncommercial 1.0.0](LICENSE) |
 
 The people shown on the lithophane panels are from stock photos, which are not covered by these licences.

@@ -34,3 +34,7 @@ The ring has about 0.1 mm of clearance per side. If it binds, scale the whole pa
 | `src/BottomPrint.step`, `src/LithophaneFrame.step` | Base and border ring |
 | `solidcraft/` | Tree top: SolidCraft source, STEP and a colour preview |
 | `lithophane/` | Panel outline drawings, the silhouette, and the script that makes it (`make_silhouette.py`, needs Pillow) |
+
+## Licence
+
+[CC BY-NC-SA 4.0](../LICENSE-CC-BY-NC-SA), the same as the hardware. Print one for yourself or as a gift; selling needs permission. See the [main README](../README.md#licence).
